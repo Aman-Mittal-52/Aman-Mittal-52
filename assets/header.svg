@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AMXN">
+  <style>
+    .g { font: 600 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #7dd3fc; white-space: pre; animation: flicker ease-in-out infinite alternate; }
+    @keyframes flicker { 0% { opacity: .18 } 50% { opacity: .55 } 100% { opacity: .25 } }
+    .t { font: 800 132px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 18px; text-anchor: middle; dominant-baseline: middle; }
+    .main { fill: #fff; }
+    .r { fill: #f43f5e; animation: gr 3.2s steps(1) infinite; mix-blend-mode: screen; }
+    .c { fill: #22d3ee; animation: gc 3.2s steps(1) infinite; mix-blend-mode: screen; }
+    @keyframes gr { 0%,86%,100% { transform: translate(0,0); opacity:0 } 88% { transform: translate(-7px,2px); opacity:1 } 91% { transform: translate(5px,-3px); opacity:1 } 94% { transform: translate(-3px,0); opacity:1 } }
+    @keyframes gc { 0%,86%,100% { transform: translate(0,0); opacity:0 } 88% { transform: translate(7px,-2px); opacity:1 } 91% { transform: translate(-5px,3px); opacity:1 } 94% { transform: translate(3px,0); opacity:1 } }
+    .sub { font: 500 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #bae6fd; text-anchor: middle; letter-spacing: 3px; }
+    .cur { fill: #22d3ee; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .scan { fill: url(#scan); animation: sweep 6s linear infinite; }
+    @keyframes sweep { from { transform: translateY(-120px) } to { transform: translateY(320px) } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3fd8"/>
+      <stop offset=".55" stop-color="#0b1a6b"/>
+      <stop offset="1" stop-color="#030616"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".45">
+      <stop offset="0" stop-color="#030616" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#030616" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7dd3fc" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <text x="0" y="14" class="g" style="animation-duration:2.5s;animation-delay:-0.00s"> # X+x0.+X#8.#8x#x0+SX0x.+x .x#S=x=X##xSX#x=0S=X..+.8Xx8x=+.. 8   X=+++X. .X.0. Sx = +x+x#8.XSSS#. x=</text>
+    <text x="0" y="32" class="g" style="animation-duration:3.2s;animation-delay:-0.37s">.SXx=SSxxx XX+8++=#088 X#.S.8.+X++X 0#==S80 xSS x#8x+x 8=+XXx=##.0 #X+Xxx 0+=S#= X+0SXX xX.=#X08+8x=X</text>
+    <text x="0" y="50" class="g" style="animation-duration:3.9s;animation-delay:-0.74s">  +=8xXXXX+8S.008+8xxx  +8X xS X +.00Sx+++ xx8.#X0X++ +X8X.888x=S0x=0SX0S8=80.X8.8. #SxX#=SS X+X x88 </text>
+    <text x="0" y="68" class="g" style="animation-duration:4.6s;animation-delay:-1.11s">.+=8X8X S .0X  .x+   X0.  # S=0Sx =08 X==X  .+==+X=xXXS0 Xx#= 88SS=S0S =xS8+xS++ +0X=x8++ 8+X0 8#X + </text>
+    <text x="0" y="86" class="g" style="animation-duration:5.3s;animation-delay:-1.48s"> Sx  .8+ +x0X +=.+=S0+8+0+8=xx.=8 SX0.x.0+x. SXX.. 0 ..x XS8+S xSx.S SX x00.  x S .+ 0S.0=S+=   X+ x0</text>
+    <text x="0" y="104" class="g" style="animation-duration:2.5s;animation-delay:-1.85s">   0  XSX8S+S+.X++ SSx0x00. S8XSxXx 0SS. S+  S0 =S0=X==+.xX     XSX8S+xS  =+ S080  x S +S =+X  ++ XSx</text>
+    <text x="0" y="122" class="g" style="animation-duration:3.2s;animation-delay:-2.22s">S0  0   x=X0X0+0.SXSxS  x S00 .x+=  S8 S  X 80 .S+ 0XxS== .xxx0. 0=X+  .+S. x0=  X   0xSS. 8+SS. X0+0</text>
+    <text x="0" y="140" class="g" style="animation-duration:3.9s;animation-delay:-2.59s">  0+X.X 0S S +0+x0XS x  xXX .   +==X S =.=x     +.XXX XS Xxx=  X  S. Sx0+ 0     = xX=S  SSSSS=  x= Sx</text>
+    <text x="0" y="158" class="g" style="animation-duration:4.6s;animation-delay:-2.96s"> S    +0+ + =  x=SxXS +SxX 00Xx.= X + xx S 00 .x.X00XX===. 0 +0x.+X 0=.+       +. xx x0.  000=x.S =+ </text>
+    <text x="0" y="176" class="g" style="animation-duration:5.3s;animation-delay:-0.33s">0 .= + =. X XXS.   x  xx=+.+ 0. x.0+x .X xX.00X0=x  XS  =0= xX  +X+ SS   XXX=.  +=+=.=0.+x =x+ x +X.X</text>
+    <text x="0" y="194" class="g" style="animation-duration:2.5s;animation-delay:-0.70s">xx0X  x.x  X+X Xxx .x+  =+0.  +X+x +0.0.+ . X0+  xx0 0  XX+  X +X = Xx00+ +x0 .+=.  0+X=.. +Xx=.     </text>
+    <text x="0" y="212" class="g" style="animation-duration:3.2s;animation-delay:-1.07s">x  +X0.+0=. x=xX.xx= =   0 = +.X0++ .X= .0X0xxX x x = x  . 0X=x0+  .X x  ..0    X. 0X0 0   =+= x  =x </text>
+    <text x="0" y="230" class="g" style="animation-duration:3.9s;animation-delay:-1.44s">. .0       x = =   x.X  + Xxx+    X0.   .xx= ..xxX  ++  0 x.X=  0=0X = +0    0 xX x    X x+.X.xxx+= .</text>
+    <text x="0" y="248" class="g" style="animation-duration:4.6s;animation-delay:-1.81s"> =X.          =X  +  =x==     x= +     X =X  .xX.    =xXX+     =+xx   . xXXx X        x .+ x   . .x =</text>
+    <text x="0" y="266" class="g" style="animation-duration:5.3s;animation-delay:-2.18s">  x+. .    X   =    ..+ ....+ .   x.x..   .   .+   xx .      x.++     =+ x+x  . x  . x . x=      . +x</text>
+    <text x="0" y="284" class="g" style="animation-duration:2.5s;animation-delay:-2.55s">.    +.    ..  x+.X==.   + x. + +.  =      Xx =  . +.      x.+ x    = = + .+x = ++     .+X .xx  xXxXX</text>
+    <text x="0" y="302" class="g" style="animation-duration:3.2s;animation-delay:-2.92s">x  .  .  x   xx  +x .= +     + x=   = . . .    =     =  +     Xx+.     =.= +=  .+. =.x  = x    +=.+  </text>
+    <text x="0" y="320" class="g" style="animation-duration:3.9s;animation-delay:-0.29s">..+xxx++  x   xx   = +=  =      x+   x+  .++    += .x   +  x   = +.= + .   +x=x     .  . =     =. =  </text>
+    <ellipse cx="600.0" cy="154.0" rx="500" ry="140" fill="url(#glow)"/>
+    <rect class="scan" x="0" y="0" width="1200" height="120"/>
+    <text x="600.0" y="138.0" class="t r">AMXN</text>
+    <text x="600.0" y="138.0" class="t c">AMXN</text>
+    <text x="600.0" y="138.0" class="t main">AMXN</text>
+    <text x="600.0" y="222.0" class="sub">ships fast web apps · over-engineers animations<tspan class="cur"> ▍</tspan></text>
+  </g>
+</svg>

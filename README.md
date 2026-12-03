@@ -1,68 +1,48 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Aman Mittal </h1>
+<p align="center">
+  <a href="https://amxn.in"><img src="assets/header.svg" width="100%" alt="AMXN" /></a>
+</p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00E8F7&vCenter=true&random=false&width=435&lines=Full+stack+Web-Developer;UI+Developer+%2F+Designer;Node+JS+Developer;Backend+Developer;React+Developer" alt="Typing SVG" />
+  <a href="https://amxn.in">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=building+a+school+OS+%40+SchoolMini;making+bookmarks+social+with+WebMarkly;teaching+the+newest+AI+tools+on+AIForUS;two+AI+products+in+stealth+%F0%9F%A4%AB;shipping+fast.+animating+harder." alt="typing" />
   </a>
 </p>
 
-<img align="right" alt="GIF" src="https://media.giphy.com/media/iIqmM5tTjmpOB9mpbn/giphy.gif" />
+```console
+amxn@delhi:~$ whoami
+software engineer. ships fast web apps, then over-engineers the animations.
 
-# Connect with me<img src="https://github.com/Aman-Mittal-52/JS101_Learning_Javasciprt/blob/main/Day%2038%20Github%20Profile%20MarkDown/assets/Handshake.gif?raw=true" height="32px">
+amxn@delhi:~$ cat now.txt
+building SchoolMini → the operating system for a school
 
-<a href="https://www.linkedin.com/in/aman-mittal-22833b288/">
-    <img align="left" alt="Aman Mittal | Linkedin" width="24px" src="https://raw.githubusercontent.com/Aman-Mittal-52/JS101_Learning_Javasciprt/ba96dfe71be7665afd57caa74937f151bcc343d4/Day%2038%20Github%20Profile%20MarkDown/assets/Linkedin.svg" />
-</a> &nbsp;&nbsp;
+amxn@delhi:~$ ls ~/shipped
+schoolmini/  webmarkly/  aiforus/  boroww/  nationcore/  ellipse-bags/  ██████/  ██████/
 
-<a href="https://www.instagram.com/code_with_aman.js/">
-    <img align="left" alt="Aman Mittal | Instagram" width="24px" src="https://raw.githubusercontent.com/Aman-Mittal-52/JS101_Learning_Javasciprt/ba96dfe71be7665afd57caa74937f151bcc343d4/Day%2038%20Github%20Profile%20MarkDown/assets/Instagram.svg" />
-</a> &nbsp;&nbsp;
-
-<a href="mailto:Amanmittle1234@gmail.com">
-    <img align="left" alt="Aman Mittal | Gmail" width="26px" src="https://raw.githubusercontent.com/Aman-Mittal-52/JS101_Learning_Javasciprt/ba96dfe71be7665afd57caa74937f151bcc343d4/Day%2038%20Github%20Profile%20MarkDown/assets/Gmail.svg" />
-</a>
-
-<br><br>
-</p>
-
-***My working tools...***
-<br>
-<p align="left">
-  <a href="https://developer.android.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="100" height="100"/>
-  </a>
-  <a href="https://aws.amazon.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="100" height="100"/>
-  </a>
-</p>
-
-<br><br>
-<div align="center">
-
-<h3>Profile Views 👀 </h3>  <img src="https://profile-counter.glitch.me/maahin2005/count.svg" height="50" alt="Profile Views"  />
-
-</div>
-<p align="center">
-  <i><b>Git Activeness</b></i>
-</p>
-<br><br>
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Aman-mittal-52&show_icons=true&locale=en&layout=compact&theme=chartreuse-light" alt="ovi" />
-</p>
-<p>&nbsp;<img align="right" src="https://github-readme-stats.vercel.app/api?username=Aman-mittal-52&show_icons=true&locale=en&theme=chartreuse-light" alt="ovi" width="410" /></p>
-<br><br><br><br><br>
-
-<h2 align="center">Stats</h2>
-<p align="center">
-  <img width="44%" src="https://github-readme-stats.vercel.app/api?username=Aman-Mittal-52&theme=dracula&cache_seconds=30&hide_border=true" />&nbsp;&nbsp;&nbsp;
-  <img width="44%" src="https://github-readme-streak-stats.herokuapp.com/?user=Aman-Mittal-52&theme=dracula&cache_seconds=30&hide_border=true" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aman-Mittal-52&theme=dracula" />
-</p>
-
-<hr>
+amxn@delhi:~$ ls ~/shipped/██████
+ls: permission denied (stealth mode)
+```
 
 <p align="center">
-  <img src="https://media.giphy.com/media/QaMcXSekUWx7aogAUr/giphy.gif" width="30" />
-  &nbsp;Git profile Trophies
-</p><br>
-<img src="https://github-profile-trophy.vercel.app/?username=Aman-mittal-52&theme=juicyfresh&no-bg=true" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,express,tailwind,threejs,postgres,prisma,mongodb,docker,figma&perline=12&theme=dark" alt="Next.js, React, TypeScript, Node.js, Express, Tailwind CSS, Three.js, PostgreSQL, Prisma, MongoDB, Docker, Figma" />
+</p>
+
+<p align="center">
+  <a href="https://schoolmini.com"><img src="https://img.shields.io/badge/SchoolMini-building-22c55e?style=flat-square&labelColor=0b1a6b" alt="SchoolMini" /></a>
+  <a href="https://webmarkly.com"><img src="https://img.shields.io/badge/WebMarkly-live-38bdf8?style=flat-square&labelColor=0b1a6b" alt="WebMarkly" /></a>
+  <a href="https://aiforus.in"><img src="https://img.shields.io/badge/AIForUS-live-38bdf8?style=flat-square&labelColor=0b1a6b" alt="AIForUS" /></a>
+  <a href="https://boroww.com"><img src="https://img.shields.io/badge/Boroww-live-38bdf8?style=flat-square&labelColor=0b1a6b" alt="Boroww" /></a>
+  <img src="https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%88%E2%96%88-stealth-f43f5e?style=flat-square&labelColor=0b1a6b" alt="stealth" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aman-Mittal-52/Aman-Mittal-52/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Aman-Mittal-52/Aman-Mittal-52/output/snake.svg" width="100%" alt="snake eating my contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://amxn.in"><b>amxn.in</b></a> ·
+  <a href="https://x.com/amxndotin">x.com/amxndotin</a> ·
+  <a href="mailto:amxn.mittal@gmail.com">say hi</a>
+</p>
